@@ -1,16 +1,7 @@
 {
   "currency": "USDT",
-  "cash": 0.0,
-  "positions": {
-    "DOGEUSDT": {
-      "quantity": 6894.930740186288,
-      "entry": 0.05795568
-    },
-    "ADAUSDT": {
-      "quantity": 1943.5593139692978,
-      "entry": 0.1459914
-    }
-  },
+  "cash": 558.9934528819476,
+  "positions": {},
   "trades": [
     {
       "bar_utc_ms": 1792717200000,
@@ -227,6 +218,24 @@
       "fill_usdt": 0.1459914,
       "fee_usdt": 0.28374294522941734,
       "reason": "momentum score 0.0171"
+    },
+    {
+      "bar_utc_ms": 1796425200000,
+      "symbol": "DOGEUSDT",
+      "side": "SELL",
+      "quantity": 6894.930740186288,
+      "fill_usdt": 0.046945919999999995,
+      "fee_usdt": 0.3236888669343262,
+      "reason": "stop-loss signal"
+    },
+    {
+      "bar_utc_ms": 1796425200000,
+      "symbol": "ADAUSDT",
+      "side": "SELL",
+      "quantity": 1943.5593139692978,
+      "fill_usdt": 0.1213568,
+      "fee_usdt": 0.2358641389535093,
+      "reason": "stop-loss signal"
     }
   ],
   "snapshots": [
@@ -4183,7 +4192,13 @@
       "cash_usdt": 0.0,
       "holdings_usdt": 645.73963,
       "total_usdt": 645.73963
+    },
+    {
+      "bar_utc_ms": 1796425200000,
+      "cash_usdt": 558.993453,
+      "holdings_usdt": 0,
+      "total_usdt": 558.993453
     }
   ],
-  "last_processed_bar": 1796400000000
+  "last_processed_bar": 1796425200000
 }
