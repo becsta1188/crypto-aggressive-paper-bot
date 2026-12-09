@@ -1,7 +1,16 @@
 {
   "currency": "USDT",
-  "cash": 558.9934528819476,
-  "positions": {},
+  "cash": -2.842170943040401e-14,
+  "positions": {
+    "BTCUSDT": {
+      "quantity": 0.008038819769479687,
+      "entry": 49708.83924
+    },
+    "SOLUSDT": {
+      "quantity": 2.5530292011191644,
+      "entry": 62.214180000000006
+    }
+  },
   "trades": [
     {
       "bar_utc_ms": 1792717200000,
@@ -236,6 +245,24 @@
       "fill_usdt": 0.1213568,
       "fee_usdt": 0.2358641389535093,
       "reason": "stop-loss signal"
+    },
+    {
+      "bar_utc_ms": 1796821200000,
+      "symbol": "BTCUSDT",
+      "side": "BUY",
+      "quantity": 0.008038819769479687,
+      "fill_usdt": 49708.83924,
+      "fee_usdt": 0.39960039960039967,
+      "reason": "momentum score 0.0333"
+    },
+    {
+      "bar_utc_ms": 1796821200000,
+      "symbol": "SOLUSDT",
+      "side": "BUY",
+      "quantity": 2.5530292011191644,
+      "fill_usdt": 62.214180000000006,
+      "fee_usdt": 0.15883461826368392,
+      "reason": "momentum score 0.0326"
     }
   ],
   "snapshots": [
@@ -4264,7 +4291,13 @@
       "cash_usdt": 558.993453,
       "holdings_usdt": 0,
       "total_usdt": 558.993453
+    },
+    {
+      "bar_utc_ms": 1796821200000,
+      "cash_usdt": -0.0,
+      "holdings_usdt": 557.320377,
+      "total_usdt": 557.320377
     }
   ],
-  "last_processed_bar": 1796774400000
+  "last_processed_bar": 1796821200000
 }
