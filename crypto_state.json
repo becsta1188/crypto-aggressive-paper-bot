@@ -1,7 +1,12 @@
 {
   "currency": "USDT",
-  "cash": 505.240756313421,
-  "positions": {},
+  "cash": 105.240756313421,
+  "positions": {
+    "LTCUSDT": {
+      "quantity": 9.399075984265258,
+      "entry": 42.51486
+    }
+  },
   "trades": [
     {
       "bar_utc_ms": 1792717200000,
@@ -272,6 +277,15 @@
       "fill_usdt": 55.5886,
       "fee_usdt": 0.14191931904933278,
       "reason": "stop-loss signal"
+    },
+    {
+      "bar_utc_ms": 1797397200000,
+      "symbol": "LTCUSDT",
+      "side": "BUY",
+      "quantity": 9.399075984265258,
+      "fill_usdt": 42.51486,
+      "fee_usdt": 0.3996003996003996,
+      "reason": "momentum score 0.0585"
     }
   ],
   "snapshots": [
@@ -4360,7 +4374,13 @@
       "cash_usdt": 505.240756,
       "holdings_usdt": 0,
       "total_usdt": 505.240756
+    },
+    {
+      "bar_utc_ms": 1797397200000,
+      "cash_usdt": 105.240756,
+      "holdings_usdt": 398.802794,
+      "total_usdt": 504.04355
     }
   ],
-  "last_processed_bar": 1797332400000
+  "last_processed_bar": 1797397200000
 }
