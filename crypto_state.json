@@ -1,10 +1,14 @@
 {
   "currency": "USDT",
-  "cash": 105.240756313421,
+  "cash": 0.0,
   "positions": {
     "LTCUSDT": {
       "quantity": 9.399075984265258,
       "entry": 42.51486
+    },
+    "LINKUSDT": {
+      "quantity": 14.444626810905758,
+      "entry": 7.2785280000000006
     }
   },
   "trades": [
@@ -286,6 +290,15 @@
       "fill_usdt": 42.51486,
       "fee_usdt": 0.3996003996003996,
       "reason": "momentum score 0.0585"
+    },
+    {
+      "bar_utc_ms": 1797476400000,
+      "symbol": "LINKUSDT",
+      "side": "BUY",
+      "quantity": 14.444626810905758,
+      "fill_usdt": 7.2785280000000006,
+      "fee_usdt": 0.10513562069272826,
+      "reason": "momentum score 0.0462"
     }
   ],
   "snapshots": [
@@ -4392,7 +4405,13 @@
       "cash_usdt": 105.240756,
       "holdings_usdt": 375.493086,
       "total_usdt": 480.733842
+    },
+    {
+      "bar_utc_ms": 1797476400000,
+      "cash_usdt": 0.0,
+      "holdings_usdt": 482.768624,
+      "total_usdt": 482.768624
     }
   ],
-  "last_processed_bar": 1797458400000
+  "last_processed_bar": 1797476400000
 }
