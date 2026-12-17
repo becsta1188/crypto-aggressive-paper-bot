@@ -4423,7 +4423,13 @@
       "cash_usdt": 0.0,
       "holdings_usdt": 498.467571,
       "total_usdt": 498.467571
+    },
+    {
+      "bar_utc_ms": 1797537600000,
+      "cash_usdt": 0.0,
+      "holdings_usdt": 502.225993,
+      "total_usdt": 502.225993
     }
   ],
-  "last_processed_bar": 1797523200000
+  "last_processed_bar": 1797537600000
 }
