@@ -4699,7 +4699,13 @@
       "cash_usdt": 0.0,
       "holdings_usdt": 489.467635,
       "total_usdt": 489.467635
+    },
+    {
+      "bar_utc_ms": 1798484400000,
+      "cash_usdt": 0.0,
+      "holdings_usdt": 475.789123,
+      "total_usdt": 475.789123
     }
   ],
-  "last_processed_bar": 1798444800000
+  "last_processed_bar": 1798484400000
 }
